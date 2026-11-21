@@ -1,0 +1,2 @@
+Bienvenue sur le wiki de Biloba, ici vous trouverez des informations sur certaines fonctionnalités de l'app
+(Notez que je suis seul sur le projet, et que le dev est ma priorité donc le wiki risque d'être incomplet)
